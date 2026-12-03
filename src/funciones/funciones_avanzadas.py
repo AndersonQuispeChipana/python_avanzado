@@ -1,4 +1,4 @@
-#crear una funcion que reciba 5 numeros eneteros y que retornen solo una lista de numeros pares, tener en cuenta las anotaciones
+   #crear una funcion que reciba 5 numeros eneteros y que retornen solo una lista de numeros pares, tener en cuenta las anotaciones
 def numeros_pares(a:int, b:int, c: int, d: int, e: int) -> list[int]:
     numeros:list[int]=[a,b,c,d,e]
     numeros_pares:list[int]=[]
